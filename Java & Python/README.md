@@ -6,3 +6,10 @@
 | 4     | Find factors of a number   | Python |
 | 5     | Find Sum of factors of a number   | Java |
 | 6     | Find Sum of factors of a number   | Python |
+| 7     | Check whether number is perfect or not   | Java |
+| 8     | Check whether number is perfect or not   | Python |
+| 9     | Check whether number is prime or not   | Java |
+| 10     | Check whether number is prime or not   | Python |
+| 11     | Count number of digits of a number   | Java |
+| 12     | Count number of digits of a number   | Python |
+
