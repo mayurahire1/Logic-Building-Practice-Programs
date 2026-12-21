@@ -12,4 +12,11 @@
 | 10     | Check whether number is prime or not   | Python |
 | 11     | Count number of digits of a number   | Java |
 | 12     | Count number of digits of a number   | Python |
-
+| 13     | Calculate sum of digits of a number   | Java |
+| 14     | Calculate sum of digits of a number   | Python |
+| 15       | Reverse a number                                      | Java       |
+| 16         | Reverse a number                                                      | Python           |
+| 17           | Check whether number is palindrome or not                                                                       | Java                 |
+| 18             |                                                                         Check whether number is palindrome or not                                        | Python                     |
+|              |                                                                       |                  |
+|              |                                                                       |                  |
