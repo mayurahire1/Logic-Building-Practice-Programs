@@ -18,5 +18,8 @@
 | 16         | Reverse a number                                                      | Python           |
 | 17           | Check whether number is palindrome or not                                                                       | Java                 |
 | 18             |                                                                         Check whether number is palindrome or not                                        | Python                     |
-|              |                                                                       |                  |
-|              |                                                                       |                  |
+| 19             | Sum of array elemets                                                                      | Java                 |
+| 20               | Sum of list elements                                                                                          | Python                     |
+| 21             | Count even elements from a array                                                                      | Java                 |
+| 22               | Count even and odd  elements from a list                                                                                                      | Python                     |
+|                |                                                                                                       |                      |
