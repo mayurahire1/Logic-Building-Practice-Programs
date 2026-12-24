@@ -14,12 +14,14 @@
 | 12     | Count number of digits of a number   | Python |
 | 13     | Calculate sum of digits of a number   | Java |
 | 14     | Calculate sum of digits of a number   | Python |
-| 15       | Reverse a number                                      | Java       |
-| 16         | Reverse a number                                                      | Python           |
-| 17           | Check whether number is palindrome or not                                                                       | Java                 |
-| 18             |                                                                         Check whether number is palindrome or not                                        | Python                     |
-| 19             | Sum of array elemets                                                                      | Java                 |
-| 20               | Sum of list elements                                                                                          | Python                     |
-| 21             | Count even elements from a array                                                                      | Java                 |
-| 22               | Count even and odd  elements from a list                                                                                                      | Python                     |
-|                |                                                                                                       |                      |
+| 15       | Reverse a number            | Java       |
+| 16         | Reverse a number                                              | Python           |
+| 17           | Check whether number is palindrome or not                          | Java                 |
+| 18             |         Check whether number is palindrome or not                                        | Python                     |
+| 19             | Sum of array elemets                                 | Java                 |
+| 20               | Sum of list elements                                            | Python                     |
+| 21             | Count even elements from a array                         | Java                 |
+| 22               | Count even and odd  elements from a list                              | Python                     |
+| 23   | Linear Search    | Java   |                                                                                                    |                      |
+| 24   | Linear Search    | Python|
+| 
